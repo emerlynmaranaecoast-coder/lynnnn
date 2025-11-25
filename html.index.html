@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Wireframe</title>
+  <link rel="stylesheet" href="style.css">
+  <style>/* General Layout */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #333;
+}
+
+/* Banner Section */
+.banner {
+  text-align: center;
+  padding: 20px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.banner img {
+  width: 300px;
+  height: 70px;
+  border-radius: 10px;
+  cursor: pointer;
+  animation: bannerSlide 6s infinite alternate;
+}
+
+@keyframes bannerSlide {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+  100% { transform: translateX(-10px); }
+}
+
+/* Main Image Section */
+.main-image {
+  text-align: center;
+  margin: 20px auto;
+  width: 80%;
+}
+
+.main-image img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Paragraph Section */
+.paragraph {
+  width: 80%;
+  margin: 20px auto;
+  line-height: 1.6;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.label {
+  font-style: italic;
+  color: #666;
+}
+
+/* Button Section */
+.button-section {
+  text-align: center;
+  margin: 30px;
+}
+
+.button-section button {
+  background: #007BFF;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button-section button:hover {
+  background: #0056b3;
+}
+
+.button-section span {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #777;
+}
+
+/* Intro Section */
+.intro {
+  width: 80%;
+  margin: 20px auto;
+  text-align: center;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Services Section */
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px auto;
+  width: 80%;
+  flex-wrap: wrap;
+}
+
+.service {
+  width: 250px;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.service-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #00aced;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+
+
+</style>
+</head>
+<body>
+
+  <!-- Banner -->
+  <div class="banner">
+    <a href="https://jisulife.ph/?srsltid=AfmBOoqWJSlepcrkvC1UkVIbElslxymQaJdN0Vb2wwUBcggIjmlLQ3ZF
+" target="_blank">
+      <img src="images2.jpg" alt="Animated Banner" class="banner-img">
+    </a>
+  </div>
+
+  <!-- Main Image -->
+  <div class="main-image">
+    <img src="images1.jpg" alt="Main Service Image" class="main-img">
+  </div>
+
+  <!-- Paragraph -->
+  <div class="paragraph">
+    <p>
+      Our clients share inspiring stories of success and transformation. From startups to established brands,
+      each journey tells how our services helped them achieve remarkable milestones.
+  </div>
+
+  <!-- Button -->
+  <div class="button-section">
+    <a href="https://jisulife.ph/?srsltid=AfmBOoqWJSlepcrkvC1UkVIbElslxymQaJdN0Vb2wwUBcggIjmlLQ3ZF
+"><button>Visit My Page</button></a>
+  </div>
+
+  <!-- Intro -->
+  <div class="intro">
+    <p>
+      Welcome to our creative hub! We specialize in delivering innovative digital solutions, from web design and
+      branding to online marketing — all crafted to elevate your online presence.
+  </div>
+
+  <!-- Service Images -->
+  <div class="services">
+    <div class="service">
+      <img src="images3.jpg" alt="Service 1" class="service-img">
+      <p>
+        Our web design service transforms your ideas into visually stunning, user-friendly websites.
+      </p>
+    </div>
+    <div class="service">
+      <img src="images4.jpg" alt="Service 2" class="service-img">
+      <p>
+        We offer branding and marketing strategies that drive engagement and business growth.
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p><a href="#">View as a Web Page</a></p>
+    <p>Web Systems Technology<br>Panpacific University Urdaneta</p>
+    <p><a href="#">unsubscribe</a></p>
+  </div>
+
+</body>
+</html>
